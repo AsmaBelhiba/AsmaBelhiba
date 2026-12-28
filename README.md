@@ -1,3 +1,3 @@
 # Hi, I'm Asma Belhiba
 
-4th-year Software Engineering student · @ Télécom SudParis, Evry, France
+Dual-degree engineering student at Télécom SudParis & SESAME | AI, Data Science & Software Engineering
